@@ -1,0 +1,330 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: rgb(236, 234, 234);
+}
+.navbar {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+.nav-items {
+  display: flex;
+  gap: 20px;
+}
+.nav-items > a {
+  text-decoration: none;
+  color: #503217;
+  font-family: Sans Serif Collection;
+  font-weight: 400;
+  font-size: 18px;
+}
+.logo {
+  display: flex;
+  justify-items: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-text {
+  font-family: sans-serif;
+  font-weight: 500;
+  font-size: 34px;
+  color: #503217;
+}
+.arrow {
+  width: 12px;
+}
+.banner {
+  background-color: #e8e6de;
+
+  display: flex;
+  gap: 10px;
+}
+.slogan-text {
+  margin-left: 220px;
+  margin-bottom: 300px;
+  display: flex;
+  flex-direction: column;
+  justify-items: center;
+}
+.slogan {
+  color: #503217;
+  font-size: 80px;
+  font-weight: 500;
+  font-family: sans-serif;
+}
+.small-text {
+  font-family: sans-serif;
+  font-weight: 400;
+  font-size: 18px;
+}
+.button {
+  border: none;
+  padding: 20px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-items: center;
+  background-color: #503217;
+  width: 120px;
+  height: 5px;
+  gap: 10px;
+}
+.shop-image {
+  width: 24px;
+  height: 24px;
+}
+.shop-text {
+  color: #f2f2f2;
+  font-family: sans-serif;
+  font-weight: 400;
+  font-size: 18px;
+}
+.banner-image {
+  width: 600px;
+  height: 550px;
+  margin-right: 220px;
+}
+.categories-logo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+.logo1 {
+  border: 1px solid #8f7d6a1a;
+  display: flex;
+  flex-direction: column;
+  justify-items: center;
+  align-items: center;
+  padding: 25px;
+}
+.category-text {
+  font-family: sans-serif;
+  font-weight: 500;
+  font-size: 48px;
+  text-align: center;
+}
+.cards {
+  display: flex;
+  justify-items: center;
+  align-items: center;
+  width: 350px;
+  padding: 10px;
+  background-color: #f2f2f2;
+  box-sizing: border-box;
+  border-radius: 10px;
+}
+.card-text {
+  display: flex;
+  flex-direction: column;
+  justify-items: center;
+  align-items: start;
+}
+.card-button {
+  border: none;
+  border-radius: 10px;
+  padding: 10px;
+  background-color: #d3744a;
+  font-family: sans-serif;
+  font-weight: 400;
+  font-size: 13px;
+  color: white;
+}
+.senitizer {
+  font-family: sans-serif;
+  font-size: 24px;
+  font-weight: 500;
+  color: #503217;
+}
+.shopping {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  justify-items: center;
+  color: #b2a79c;
+  text-decoration: underline;
+}
+.image1 {
+  background-color: #b2a79c;
+}
+.card-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 33px;
+  margin-top: 80px;
+}
+.product-container{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 50px;
+  gap: 50px;
+}
+.health-products{
+  display: flex;
+  flex-direction: column;
+
+}
+.product-image{
+  background-color: white;
+ 
+  border-radius: 10px;
+  width: 200px;
+  height: 200px;
+  position: relative;
+  padding: 20px;
+}
+.product-button{
+  position: absolute;
+  left: 20px;
+  top: 20px;
+  padding: 10px;
+  background-color: #D3744A;
+  font-family: sans-serif;
+  font-size: 13px;
+  border: none;
+  border-radius: 10px;
+  color: white;
+
+
+}
+.img1{
+  position: absolute;
+  top: 40px;
+  left: 80px;
+}
+.product-text{
+
+  font-family: sans-serif;
+  font-size: 24px;
+}
+.pules{
+  display: flex;
+  gap: 5px;
+  font-size: 18px;
+}
+.crossed{
+  text-decoration: line-through;
+}
+.clients{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.massage-box{
+  background-color: white;
+  border-radius: 10px;
+  width: 1000px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  padding: 50px;
+  margin-bottom: 30px;
+}
+.quote{
+  width: 50px;
+}
+.client-image{
+  display: flex;
+  justify-items: center;
+  align-items: center;
+  gap: 10px;
+}
+.client{
+  width: 50px;
+  height: 50px;
+  border-radius: 100%;
+  border: 1px dashed;
+  padding: 3px;
+}
+.client-text{
+  font-family: sans-serif;
+  font-size: 18px;
+}
+.name{
+  font-weight: bold;
+}
+.client-image-container{
+  display: flex;
+  gap: 100px;
+}
+.footer{
+  background-color: rgb(214, 208, 208);
+  padding: 20px;
+}
+.footer-content{
+  display: flex;
+  justify-content: space-around;
+  font-family: sans-serif;
+  margin: 0px 250px;
+}
+.pages{
+  display: flex;
+  flex-direction: column;
+  font-size: 18px;
+}
+.p-home{
+  font-weight: bold;
+  text-decoration: underline;
+}
+.utility{
+  display: flex;
+  flex-direction: column;
+  font-size: 18px;
+}
+h1{
+  font-size: 24px;
+}
+.medifit-content{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.medifit-image{
+  display: flex;
+  justify-items: center;
+  align-items: center;
+  gap: 10px;
+}
+.footer-image{
+  width: 50px;
+  height: 50px;
+}
+.logo-footer{
+  font-size: 70px;
+}
+.footer-slogan{
+  font-size: 18px;
+  text-align: center;
+  width: 300px;
+}
+.footer-icons{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+}
+.icons{
+  width: 40px;
+  height: 40px;
+}
+.address-contact{
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.footer-text{
+  text-align: center;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+}
+.designer{
+  color: rgb(9, 146, 100);
+  text-decoration: underline;
+}
